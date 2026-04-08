@@ -1,4 +1,5 @@
 import os
+import datetime
 
 # config.py - Sample configuration file for Git and Azure DevOps settings
 
@@ -16,3 +17,7 @@ CONFIG = {
 # Function to get config value
 def get_config(key):
     return CONFIG.get(key, None)
+
+# Function to print current date and time
+def print_current_datetime():
+    print(datetime.datetime.now())
